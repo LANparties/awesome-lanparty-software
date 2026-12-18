@@ -56,6 +56,7 @@ If you are not sure where to put something, open an issue instead ;)
 - [Wilfred](https://github.com/wilfred-dev/wilfred) – "Wilfred is a command-line interface for running and managing game servers locally. It uses Docker to run game servers in containers, which means they are completely separated. Wilfred can run any game that can run in Docker."
 - [standalone-rcon-client](https://github.com/Egosar93/standalone-rcon-client) - "The Standalone RCON Client is a web-based tool for securely sending RCON commands to CS2 servers."
 - [5stack.gg](https://docs.5stack.gg/) - "5stack: A Comprehensive Panel for Matchmaking, Server Management, Match Management, and Tournament Management"
+- [SwissBot](https://swissbot.eu/) - Hosted CS2 tournament automation (commercial, pay per map) that runs matches on your own servers over RCON: map veto, BO1/BO3/BO5 series, pauses, brackets and statistics. Free reference server configs: [swissbot-cs2](https://github.com/PlayUPSK/swissbot-cs2).
 - [LANPilot](https://github.com/lan-dot-party/LANPilot) - "LANPilot: A web interface for monitoring and remote-controlling game servers at LAN parties without loggin into the machine"
 
 ### Gameserver Configs
