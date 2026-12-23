@@ -27,6 +27,7 @@ If you are not sure where to put something, open an issue instead ;)
 - [ploynt LAN Planner](https://ploynt.com/en/lan-planen) – "An interactive Lanparty venue planner: place tables and zones, escape routes,
   power circuits, network cables, switch ports and an extensive budget to calculate your aparty. All from the same plan. Includes
   a 3D view of the hall and a 22-point safety check. Free. No Login needed."
+- [Bracketmade](https://bracketmade.com/) – Browser-based bracket generator for the LAN's game tournaments: single and double elimination, round robin and Swiss, with a shareable link. Free up to 16 teams, no login needed.
 
 ### Server Management
 
