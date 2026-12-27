@@ -57,6 +57,7 @@ If you are not sure where to put something, open an issue instead ;)
 - [standalone-rcon-client](https://github.com/Egosar93/standalone-rcon-client) - "The Standalone RCON Client is a web-based tool for securely sending RCON commands to CS2 servers."
 - [5stack.gg](https://docs.5stack.gg/) - "5stack: A Comprehensive Panel for Matchmaking, Server Management, Match Management, and Tournament Management"
 - [LANPilot](https://github.com/lan-dot-party/LANPilot) - "LANPilot: A web interface for monitoring and remote-controlling game servers at LAN parties without loggin into the machine"
+- [reHLSW](https://github.com/triple030/reHLSW) - Open source HLSW rewrite for Windows and Linux. Scans LAN and VPN adapters across 170+ games in one window, handles direct joining across multiple game installs, queries internet master servers and includes RCON support.
 
 ### Gameserver Configs
 
